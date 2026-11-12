@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Harp Vending, Inc. | Homepage concept</title>
+<meta name="description" content="Harp Vending, Inc. of Sweetwater, Texas: coin-operated jukeboxes, video games, pool tables, electronic darts, cranes, air hockey and ATMs for locations in the Big Country. Serving West Texas since 1953.">
+<meta name="theme-color" content="#5A1120">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cherry: #5A1120;
+    --cherry-deep: #2E0811;
+    --cherry-band: #9A1F31;
+    --amber: #F2B04A;
+    --chrome-lo: #6F777E;
+    --chrome-mid: #C3C9CE;
+    --chrome-hi: #EEF1F3;
+    --card: #FAF6EC;
+    --formica: #DFE8E3;
+    --ink: #26141A;
+    --paper: #FFF4E2;
+    --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --body: "Libre Franklin", "Franklin Gothic Book", Arial, sans-serif;
+    --script: "Yellowtail", "Brush Script MT", cursive;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--formica);
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--cherry-band); outline-offset: 3px; border-radius: 2px; }
+  .on-dark :focus-visible { outline-color: var(--amber); }
+  .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 40px; }
+
+  /* concept banner */
+  .concept {
+    background: var(--cherry-deep);
+    color: #E9D3D7;
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    padding: 8px 40px;
+    text-align: left;
+  }
+  .concept strong { color: #fff; font-weight: 600; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative;
+    color: var(--paper);
+    background:
+      radial-gradient(120% 90% at 78% 30%, rgba(132, 30, 48, 0.55), rgba(90, 17, 32, 0) 60%),
+      linear-gradient(100deg, #4C0E1B 0%, var(--cherry) 45%, #4A0D19 100%);
+    overflow: hidden;
+  }
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 0 18px;
+    border-bottom: 1px solid rgba(255, 244, 226, 0.14);
+  }
+  .mark { margin: 0; display: flex; align-items: baseline; gap: 8px; line-height: 1; }
+  .mark-script {
+    font-family: var(--script);
+    font-size: 2.6rem;
+    font-weight: 400;
+    color: var(--chrome-hi);
+    background: linear-gradient(180deg, #FFFFFF 0%, #E3E7EA 42%, #8E979E 54%, #D5DADE 72%, #FFFFFF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding: 0 0.1em 0.12em 0;
+  }
+  .mark-inc { font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: 0.04em; color: var(--chrome-mid); }
+  .topnav { display: flex; align-items: center; gap: 30px; font-size: 0.9375rem; }
+  .topnav a { text-decoration: none; color: rgba(255, 244, 226, 0.82); padding: 6px 0; }
+  .topnav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 5px; }
+  .topnav .topphone {
+    color: var(--paper);
+    font-weight: 700;
+    font-size: 1.0625rem;
+    padding: 9px 18px;
+    border: 2px solid var(--chrome-mid);
+    border-radius: 40px;
+  }
+  .topnav .topphone:hover { background: rgba(255, 255, 255, 0.08); text-decoration: none; }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+    gap: 32px;
+    align-items: end;
+  }
+  .hero-copy { padding: 56px 0 76px; }
+  .hero h1 {
+    margin: 0 0 30px;
+    font-family: var(--display);
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: clamp(3.9rem, 8.2vw, 8.25rem);
+    line-height: 0.86;
+    letter-spacing: 0.005em;
+    color: var(--paper);
+    text-shadow: 0 0 22px rgba(242, 176, 74, 0.28), 0 2px 0 rgba(0, 0, 0, 0.18);
+  }
+  .hero h1 span { display: block; }
+  .lede { margin: 0 0 34px; max-width: 34em; font-size: 1.125rem; color: rgba(255, 244, 226, 0.88); }
+  .ask { margin: 0 0 14px; font-weight: 600; font-size: 1.1875rem; color: var(--paper); }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+  .btn-call {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 58px;
+    padding: 14px 28px 14px 22px;
+    border-radius: 40px;
+    background: var(--amber);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 1.1875rem;
+    text-decoration: none;
+    box-shadow: 0 0 0 4px var(--cherry), 0 0 0 6px var(--chrome-mid), 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+  .btn-call:hover { background: #F7C066; }
+  .btn-call svg { width: 22px; height: 22px; flex: none; }
+  .mail { color: rgba(255, 244, 226, 0.9); font-size: 1rem; text-underline-offset: 4px; }
+  .mail:hover { color: #fff; }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 7px;
+    background: linear-gradient(180deg, #F4F6F7 0%, #B7BEC4 45%, #6F777E 100%);
+    box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.35);
+  }
+  .hero-art { align-self: end; justify-self: end; width: 100%; max-width: 470px; margin-bottom: 0; }
+  .hero-art svg { width: 100%; height: auto; }
+  .bub { animation: rise var(--t, 8s) linear infinite; animation-delay: var(--d, 0s); }
+  @keyframes rise {
+    0% { transform: translateY(0); opacity: 0; }
+    8% { opacity: 0.95; }
+    88% { opacity: 0.85; }
+    100% { transform: translateY(-500px); opacity: 0; }
+  }
+
+  /* ---------- selector ---------- */
+  .selector { padding: 96px 0 104px; }
+  .sel-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.6fr);
+    gap: 56px;
+    align-items: start;
+  }
+  h2 {
+    margin: 0 0 18px;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(2.4rem, 4vw, 3.4rem);
+    line-height: 0.98;
+    letter-spacing: 0.005em;
+  }
+  .sel-intro p { margin: 0 0 16px; max-width: 30em; }
+  .sel-intro .hint { color: #4E3A3F; font-size: 1rem; }
+
+  .rack-frame {
+    padding: 9px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #F6F8F9 0%, #9AA2A8 22%, #EEF1F3 46%, #7C848B 70%, #E3E7EA 100%);
+    box-shadow: 0 18px 40px rgba(38, 20, 26, 0.22);
+  }
+  .rack {
+    border-radius: 15px;
+    padding: 22px 22px 24px;
+    background:
+      linear-gradient(180deg, rgba(255, 210, 140, 0.10), rgba(255, 210, 140, 0) 40%),
+      var(--cherry-deep);
+    box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.55);
+  }
+  .strips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+    align-items: start;
+  }
+  .strip {
+    background: linear-gradient(180deg, #FFFDF7, var(--card));
+    border-radius: 3px;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset, 0 2px 0 rgba(0, 0, 0, 0.35);
+  }
+  .strip summary {
+    list-style: none;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) 44px;
+    align-items: stretch;
+    min-height: 78px;
+  }
+  .strip summary::-webkit-details-marker { display: none; }
+  .code {
+    grid-row: 1 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 1.125rem;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    background: linear-gradient(90deg, #A9B0B6, #F2F4F5 45%, #C3C9CE);
+    border-radius: 3px 0 0 3px;
+  }
+  .t {
+    grid-column: 2;
+    align-self: end;
+    padding: 10px 0 4px 14px;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 1.5rem;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+  .band {
+    grid-column: 2 / 4;
+    display: block;
+    min-height: 26px;
+    margin: 4px 0 12px;
+    padding: 4px 14px 3px;
+    background: var(--cherry-band);
+    color: #FFF6EA;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .knob {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+    justify-self: center;
+    position: relative;
+    width: 26px;
+    height: 26px;
+    margin-bottom: 2px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #FFFFFF, #C3C9CE 55%, #7C848B);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+  .knob::before, .knob::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 2.5px;
+    margin: -1.25px 0 0 -6px;
+    background: var(--ink);
+    border-radius: 2px;
+    transition: transform 0.2s ease;
+  }
+  .knob::after { transform: rotate(90deg); }
+  .strip[open] .knob::after { transform: rotate(0deg); }
+  .strip[open] .knob { background: radial-gradient(circle at 35% 30%, #FFE6A8, var(--amber) 60%, #B97A1D); }
+  .strip summary:hover .t { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .strip summary:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+  .more {
+    padding: 2px 18px 18px 66px;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  .more p { margin: 0 0 10px; }
+  .more p:last-child { margin-bottom: 0; }
+  .more a { color: var(--cherry-band); font-weight: 600; text-underline-offset: 3px; }
+  .rack-note { margin: 18px 4px 0; color: #E9D3D7; font-size: 0.9375rem; }
+  .rack-note a { color: var(--paper); font-weight: 600; }
+
+  /* ---------- story ---------- */
+  .story { background: var(--cherry-deep); color: var(--paper); padding: 100px 0 108px; }
+  .story-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 72px;
+    align-items: start;
+  }
+  .story h2 { color: var(--paper); max-width: 11em; }
+  .story-copy p { margin: 0 0 18px; max-width: 32em; color: rgba(255, 244, 226, 0.88); }
+  .pledge {
+    margin: 34px 0 0;
+    padding: 22px 0 0;
+    border-top: 2px solid rgba(195, 201, 206, 0.5);
+    max-width: 30em;
+  }
+  .pledge p {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.65rem;
+    line-height: 1.15;
+    color: var(--paper);
+  }
+  .timeline { list-style: none; margin: 6px 0 0; padding: 0; position: relative; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 14px;
+    bottom: 14px;
+    width: 3px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #7C848B, #EEF1F3, #9AA2A8);
+  }
+  .timeline li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 4px 18px;
+    padding: 0 0 30px 40px;
+  }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #FFE6A8, var(--amber) 60%, #B97A1D);
+    box-shadow: 0 0 0 3px var(--cherry-deep);
+  }
+  .yr {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 2.4rem;
+    line-height: 1;
+    color: var(--amber);
+  }
+  .timeline p { margin: 3px 0 0; color: rgba(255, 244, 226, 0.9); }
+
+  /* ---------- contact ---------- */
+  .contact { padding: 100px 0 108px; }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: start;
+  }
+  .contact .lead { margin: 0 0 30px; max-width: 30em; }
+  .bigphone {
+    display: inline-block;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(3rem, 5.4vw, 4.6rem);
+    line-height: 1;
+    color: var(--cherry-band);
+    text-decoration: none;
+    padding: 4px 0;
+  }
+  .bigphone:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .lines { margin: 10px 0 0; font-size: 1.0625rem; }
+  .lines a { color: var(--ink); }
+  dl.facts {
+    margin: 32px 0 0;
+    padding-top: 22px;
+    border-top: 2px solid rgba(38, 20, 26, 0.14);
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 10px 18px;
+  }
+  dl.facts dt { font-weight: 700; }
+  dl.facts dd { margin: 0; }
+  dl.facts a, .addr a { color: var(--cherry-band); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .addr { margin: 26px 0 0; font-style: normal; font-size: 1.0625rem; line-height: 1.55; }
+  .directions { display: inline-block; margin-top: 8px; padding: 4px 0; font-weight: 600; }
+  .addr .directions { display: block; width: max-content; }
+  .shop {
+    margin: 0;
+    padding: 10px 10px 0;
+    background: #fff;
+    box-shadow: 0 1px 0 rgba(38, 20, 26, 0.12), 0 16px 34px rgba(38, 20, 26, 0.16);
+  }
+  .shop img { width: 100%; height: auto; aspect-ratio: 659 / 280; object-fit: cover; }
+  .shop figcaption { padding: 10px 2px 12px; font-size: 0.9375rem; color: #4E3A3F; }
+
+  /* ---------- footer ---------- */
+  .foot { background: var(--cherry-deep); color: rgba(255, 244, 226, 0.8); padding: 40px 0 44px; font-size: 0.9375rem; }
+  .foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; }
+  .foot .mark-script { font-size: 2.1rem; }
+  .foot p { margin: 0; }
+  .foot a { color: var(--paper); text-underline-offset: 3px; }
+
+  .nw { white-space: nowrap; }
+  .callbar { display: none; }
+
+  /* ---------- tablet ---------- */
+  @media (max-width: 1080px) {
+    .topnav a.navlink { display: none; }
+    .sel-grid { grid-template-columns: 1fr; gap: 32px; }
+    .story-grid, .contact-grid { gap: 48px; }
+  }
+
+  /* ---------- phone ---------- */
+  @media (max-width: 760px) {
+    body { font-size: 1.0625rem; }
+    .wrap { padding: 0 20px; }
+    .concept { padding: 8px 20px; font-size: 0.75rem; }
+    .topbar { padding: 14px 0 10px; }
+    .mark { white-space: nowrap; }
+    .mark-script { font-size: 2.15rem; }
+    .topnav { display: none; }
+    .lede-list { display: none; }
+    .hero-grid { grid-template-columns: 1fr; gap: 0; }
+    .hero-copy { padding: 30px 0 34px; }
+    .hero h1 { font-size: 4.15rem; margin-bottom: 20px; }
+    .lede { font-size: 1.0625rem; margin-bottom: 24px; }
+    .ask { font-size: 1.0625rem; margin-bottom: 12px; }
+    .actions { gap: 16px; }
+    .btn-call { width: 100%; justify-content: center; }
+    .mail { font-size: 0.9375rem; }
+    .hero-art { justify-self: center; max-width: 330px; height: 300px; overflow: hidden; }
+    .selector, .story, .contact { padding: 64px 0 72px; }
+    .rack-frame { padding: 6px; border-radius: 16px; margin: 0 -6px; }
+    .rack { padding: 14px 12px 16px; border-radius: 11px; }
+    .strips { grid-template-columns: 1fr; gap: 10px; }
+    .strip summary { grid-template-columns: 46px minmax(0, 1fr) 42px; min-height: 74px; }
+    .code { font-size: 1.0625rem; }
+    .story-grid, .contact-grid { grid-template-columns: 1fr; }
+    .t { font-size: 1.4rem; padding-left: 12px; }
+    .band { padding-left: 12px; }
+    .more { padding: 2px 16px 16px 58px; }
+    .timeline li { grid-template-columns: 1fr; padding-left: 34px; padding-bottom: 26px; }
+    .yr { font-size: 2.1rem; }
+    .pledge p { font-size: 1.4rem; }
+    dl.facts { grid-template-columns: 88px minmax(0, 1fr); gap: 10px 12px; }
+    .contact-grid { gap: 44px; }
+    .shop-col { order: 2; }
+    .shop { padding: 7px 7px 0; }
+
+    .callbar {
+      display: block;
+      position: sticky;
+      bottom: 0;
+      z-index: 20;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(46, 8, 17, 0.97);
+      border-top: 2px solid var(--chrome-mid);
+    }
+    .callbar a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      border-radius: 40px;
+      background: var(--amber);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 1.125rem;
+      text-decoration: none;
+    }
+    .callbar svg { width: 20px; height: 20px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .bub { animation: none; transform: translateY(var(--rest, -200px)); opacity: 0.9; }
+    .knob::before, .knob::after { transition: none; }
+  }
+</style>
+<!-- Microsoft Clarity: anonymous visit stats for this concept -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zadcpfjdhj");
+</script>
+</head>
+<body>
+<div class="concept"><strong>Homepage concept</strong> prepared for Harp Vending, Inc. by Fakhar Rashid. This is a design preview, not the live website, and it is not affiliated with or approved by Harp Vending, Inc. The photos are not Fakhar Rashid's property. They are from the business's current website and are used only for this preview.</div>
+
+<header class="hero on-dark" id="top">
+  <div class="wrap">
+    <div class="topbar">
+      <p class="mark"><span class="mark-script">Harp Vending</span><span class="mark-inc">Inc.</span></p>
+      <nav class="topnav" aria-label="On this page">
+        <a class="navlink" href="#equipment">Equipment</a>
+        <a class="navlink" href="#story">Our story</a>
+        <a class="navlink" href="#contact">Contact</a>
+        <a class="topphone" href="tel:+13252351200">325-235-1200</a>
+      </nav>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1><span>Serving</span> <span>West Texas</span> <span>since 1953</span></h1>
+        <p class="lede">Harp Vending provides coin-operated amusement machines to locations in the Big Country and the surrounding area<span class="lede-list">: jukeboxes, video games, pool tables, electronic darts, cranes, air hockey and ATMs</span>.</p>
+        <p class="ask">Want machines in your location?</p>
+        <div class="actions">
+          <a class="btn-call" href="tel:+13252351200"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 325-235-1200</a>
+          <a class="mail" href="mailto:office@harpvending.com">or email office@harpvending.com</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <svg viewBox="0 0 520 760" role="img" aria-labelledby="art-title">
+          <title id="art-title">Drawing of the top of a 1950s jukebox: a chrome arch with bubble tubes, the words Amusement Vending at its Best in the dome, a window of title strips and a chrome grille.</title>
+          <defs>
+            <linearGradient id="lit" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="760">
+              <stop offset="0" stop-color="#FFE7AE"/>
+              <stop offset="0.28" stop-color="#F7B748"/>
+              <stop offset="0.62" stop-color="#EC8C2C"/>
+              <stop offset="1" stop-color="#B9392B"/>
+            </linearGradient>
+            <radialGradient id="glass" cx="0.5" cy="0.12" r="0.9">
+              <stop offset="0" stop-color="#7A1A2C"/>
+              <stop offset="0.55" stop-color="#3F0C18"/>
+              <stop offset="1" stop-color="#22060D"/>
+            </radialGradient>
+            <linearGradient id="slat" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#6F777E"/>
+              <stop offset="0.4" stop-color="#F4F6F7"/>
+              <stop offset="0.7" stop-color="#B7BEC4"/>
+              <stop offset="1" stop-color="#5E666D"/>
+            </linearGradient>
+            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="11"/>
+            </filter>
+            <filter id="textglow" x="-10%" y="-30%" width="120%" height="160%">
+              <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+              <feFlood flood-color="#F2B04A" flood-opacity="0.55"/>
+              <feComposite in2="b" operator="in" result="g"/>
+              <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <clipPath id="tubes">
+              <rect x="38" y="262" width="32" height="498"/>
+              <rect x="450" y="262" width="32" height="498"/>
+            </clipPath>
+          </defs>
+
+          <!-- glass window -->
+          <path d="M80 760 V262 A180 180 0 0 1 440 262 V760 Z" fill="url(#glass)"/>
+
+          <!-- glow behind the lit band -->
+          <path d="M54 760 V262 A206 206 0 0 1 466 262 V760" fill="none" stroke="#F7B748" stroke-width="40" opacity="0.38" filter="url(#glow)"/>
+          <!-- lit band and bubble tubes -->
+          <path d="M54 760 V262 A206 206 0 0 1 466 262 V760" fill="none" stroke="url(#lit)" stroke-width="30"/>
+          <path d="M50 760 V262 A210 210 0 0 1 470 262 V760" fill="none" stroke="#FFF3D2" stroke-width="5" opacity="0.45"/>
+
+          <!-- bubbles -->
+          <g clip-path="url(#tubes)" fill="#FFF6DE" fill-opacity="0.85">
+            <circle class="bub" cx="51" cy="760" r="3.5" style="--t:7.5s;--d:-1s;--rest:-120px"/>
+            <circle class="bub" cx="57" cy="760" r="2.5" style="--t:9s;--d:-3.4s;--rest:-210px"/>
+            <circle class="bub" cx="53" cy="760" r="4.5" style="--t:8.2s;--d:-5.2s;--rest:-330px"/>
+            <circle class="bub" cx="58" cy="760" r="3" style="--t:10s;--d:-7.6s;--rest:-420px"/>
+            <circle class="bub" cx="50" cy="760" r="2.5" style="--t:8.8s;--d:-2.2s;--rest:-270px"/>
+            <circle class="bub" cx="55" cy="760" r="3.8" style="--t:9.6s;--d:-6.4s;--rest:-380px"/>
+            <circle class="bub" cx="469" cy="760" r="3.5" style="--t:8s;--d:-2.6s;--rest:-150px"/>
+            <circle class="bub" cx="463" cy="760" r="2.5" style="--t:9.4s;--d:-0.8s;--rest:-250px"/>
+            <circle class="bub" cx="467" cy="760" r="4.5" style="--t:7.8s;--d:-4.4s;--rest:-350px"/>
+            <circle class="bub" cx="462" cy="760" r="3" style="--t:10.4s;--d:-6.9s;--rest:-440px"/>
+            <circle class="bub" cx="470" cy="760" r="2.5" style="--t:8.6s;--d:-5.9s;--rest:-300px"/>
+            <circle class="bub" cx="465" cy="760" r="3.8" style="--t:9.2s;--d:-8.2s;--rest:-190px"/>
+          </g>
+
+          <!-- outer chrome trim -->
+          <g fill="none">
+            <path d="M28 760 V262 A232 232 0 0 1 492 262 V760" stroke="#5E666D" stroke-width="17"/>
+            <path d="M28 760 V262 A232 232 0 0 1 492 262 V760" stroke="#C3C9CE" stroke-width="12"/>
+            <path d="M28 760 V262 A232 232 0 0 1 492 262 V760" stroke="#EEF1F3" stroke-width="6"/>
+            <path d="M27 760 V262 A233 233 0 0 1 493 262 V760" stroke="#FFFFFF" stroke-width="1.6"/>
+            <!-- inner chrome trim -->
+            <path d="M78 760 V262 A182 182 0 0 1 442 262 V760" stroke="#5E666D" stroke-width="8"/>
+            <path d="M78 760 V262 A182 182 0 0 1 442 262 V760" stroke="#DDE2E5" stroke-width="4.5"/>
+            <path d="M78 760 V262 A182 182 0 0 1 442 262 V760" stroke="#FFFFFF" stroke-width="1.4"/>
+          </g>
+
+          <!-- slogan in the dome -->
+          <g filter="url(#textglow)" fill="#FFF3DA" text-anchor="middle" font-family="Yellowtail, cursive">
+            <text x="260" y="188" font-size="38">Amusement Vending</text>
+            <text x="260" y="236" font-size="38">at its Best</text>
+          </g>
+
+          <!-- title strip window -->
+          <rect x="114" y="282" width="292" height="136" rx="8" fill="#1C050A" stroke="#C3C9CE" stroke-width="4"/>
+          <g>
+            <rect x="128" y="296" width="128" height="30" rx="2" fill="#FAF6EC"/>
+            <rect x="264" y="296" width="128" height="30" rx="2" fill="#FAF6EC"/>
+            <rect x="128" y="335" width="128" height="30" rx="2" fill="#FAF6EC"/>
+            <rect x="264" y="335" width="128" height="30" rx="2" fill="#FAF6EC"/>
+            <rect x="128" y="374" width="128" height="30" rx="2" fill="#FAF6EC"/>
+            <rect x="264" y="374" width="128" height="30" rx="2" fill="#FAF6EC"/>
+            <g fill="#9A1F31">
+              <rect x="146" y="311" width="110" height="7"/><rect x="282" y="311" width="110" height="7"/>
+              <rect x="146" y="350" width="110" height="7"/><rect x="282" y="350" width="110" height="7"/>
+              <rect x="146" y="389" width="110" height="7"/><rect x="282" y="389" width="110" height="7"/>
+            </g>
+            <g fill="#26141A" opacity="0.55">
+              <rect x="150" y="302" width="62" height="4"/><rect x="286" y="302" width="48" height="4"/>
+              <rect x="150" y="341" width="54" height="4"/><rect x="286" y="341" width="70" height="4"/>
+              <rect x="150" y="380" width="44" height="4"/><rect x="286" y="380" width="58" height="4"/>
+            </g>
+            <g fill="#C3C9CE">
+              <rect x="128" y="296" width="12" height="30"/><rect x="264" y="296" width="12" height="30"/>
+              <rect x="128" y="335" width="12" height="30"/><rect x="264" y="335" width="12" height="30"/>
+              <rect x="128" y="374" width="12" height="30"/><rect x="264" y="374" width="12" height="30"/>
+            </g>
+          </g>
+
+          <!-- grille -->
+          <g fill="url(#slat)">
+            <rect x="126" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="159" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="192" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="225" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="258" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="291" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="324" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="357" y="452" width="13" height="320" rx="6.5"/>
+            <rect x="390" y="452" width="13" height="320" rx="6.5"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="after-hero">
+<main>
+  <section class="selector" id="equipment" aria-labelledby="equipment-h">
+    <div class="wrap sel-grid">
+      <div class="sel-intro">
+        <h2 id="equipment-h">What we can put in your location</h2>
+        <p>Our equipment includes jukeboxes, video games, pool tables, electronic darts, cranes, air hockey, touch screen games and other amusement machines, plus ATMs, bulk vending and changers.</p>
+        <p class="hint">Each title strip opens like a selection on the box. Pick one to read more.</p>
+      </div>
+
+      <div class="rack-frame">
+        <div class="rack on-dark">
+          <ul class="strips">
+            <li><details class="strip">
+              <summary><span class="code">A1</span><span class="t">Jukeboxes</span><span class="knob" aria-hidden="true"></span><span class="band">TouchTunes digital</span></summary>
+              <div class="more">
+                <p>If you are considering a jukebox for your location, a TouchTunes digital jukebox is a sure choice. It will make your patrons very happy, and its profitability and reliability can't be beat.</p>
+                <p><a href="tel:+13252351200">Ask about jukeboxes: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">A2</span><span class="t">Video games</span><span class="knob" aria-hidden="true"></span><span class="band">Games we own and operate</span></summary>
+              <div class="more">
+                <p>The games we place are owned and operated by Harp Vending. Contact us for more information on the games and services we can provide for your location.</p>
+                <p><a href="tel:+13252351200">Ask about video games: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">B1</span><span class="t">Pool tables</span><span class="knob" aria-hidden="true"></span><span class="band">Valley and Dynamo</span></summary>
+              <div class="more">
+                <p>You can't go wrong with a Valley or Dynamo pool table.</p>
+                <p><a href="tel:+13252351200">Ask about pool tables: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">B2</span><span class="t">Electronic darts</span><span class="knob" aria-hidden="true"></span><span class="band" aria-hidden="true"></span></summary>
+              <div class="more">
+                <p><a href="tel:+13252351200">Ask about electronic darts: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">C1</span><span class="t">Cranes</span><span class="knob" aria-hidden="true"></span><span class="band" aria-hidden="true"></span></summary>
+              <div class="more">
+                <p><a href="tel:+13252351200">Ask about cranes: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">C2</span><span class="t">Air hockey</span><span class="knob" aria-hidden="true"></span><span class="band" aria-hidden="true"></span></summary>
+              <div class="more">
+                <p><a href="tel:+13252351200">Ask about air hockey: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">D1</span><span class="t">ATMs</span><span class="knob" aria-hidden="true"></span><span class="band">Cash loading and maintenance</span></summary>
+              <div class="more">
+                <p>When it comes to ATMs, we provide everything, including cash loading and maintenance. You do nothing but provide the spot where the ATM will be located (and a phone line or internet, if applicable).</p>
+                <p><a href="tel:+13252351200">Ask about ATMs: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">D2</span><span class="t">Touch screen games</span><span class="knob" aria-hidden="true"></span><span class="band" aria-hidden="true"></span></summary>
+              <div class="more">
+                <p><a href="tel:+13252351200">Ask about touch screen games: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">E1</span><span class="t">Bulk vending</span><span class="knob" aria-hidden="true"></span><span class="band">Gravity Hill and Skittle Ball</span></summary>
+              <div class="more">
+                <p>Bulk vending machines, including Gravity Hill and Skittle Ball.</p>
+                <p><a href="tel:+13252351200">Ask about bulk vending: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+            <li><details class="strip">
+              <summary><span class="code">E2</span><span class="t">Changers</span><span class="knob" aria-hidden="true"></span><span class="band" aria-hidden="true"></span></summary>
+              <div class="more">
+                <p><a href="tel:+13252351200">Ask about changers: <span class="nw">325-235-1200</span></a></p>
+              </div>
+            </details></li>
+          </ul>
+          <p class="rack-note">Something else in mind? We also have other amusement machines. Call <a href="tel:+13252351200">325-235-1200</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story on-dark" id="story" aria-labelledby="story-h">
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <h2 id="story-h">From Pee Wee Harp to the Linebaughs</h2>
+        <p>Mr. I.L. (Pee Wee) Harp started Harp Vending in September 1953 and owned and operated it for thirty years. Since 1983 it has been run by the Linebaughs, the first of whom joined the company in 1965.</p>
+        <blockquote class="pledge">
+          <p>We at Harp Vending, Inc. strive to provide service with extremely high quality, integrity and reliability.</p>
+        </blockquote>
+      </div>
+
+      <ol class="timeline">
+        <li><span class="yr">1953</span><p>In September, Mr. I.L. (Pee Wee) Harp founds Harp Vending.</p></li>
+        <li><span class="yr">1965</span><p>Ronald L. Linebaugh starts with the company.</p></li>
+        <li><span class="yr">1983</span><p>In September, Ronald L. Linebaugh and the late Rubye F. Linebaugh buy the business from Mr. Harp.</p></li>
+        <li><span class="yr">1987</span><p>Ronald L. Linebaugh, Jr. starts with the company.</p></li>
+        <li><span class="yr">1995</span><p>Ronald Jr. becomes a partner.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact-grid">
+      <div class="shop-col">
+        <figure class="shop">
+          <img src="images/harp-vending-shop.jpg" width="659" height="280" alt="The Harp Vending building at 2300 E. Broadway in Sweetwater: a long white metal building with a stone entrance and a sign reading Harp Vending 235-1200.">
+          <figcaption>The building at 2300 E. Broadway</figcaption>
+        </figure>
+        <address class="addr">
+          Harp Vending, Inc.<br>2300 E. Broadway<br>Sweetwater, TX 79556
+          <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=2300%20E.%20Broadway%2C%20Sweetwater%2C%20TX%2079556">Get directions</a>
+        </address>
+      </div>
+
+      <div>
+        <h2 id="contact-h">Please contact us</h2>
+        <p class="lead">For more information on the games and services we can provide for your location, call the Sweetwater office or send an email.</p>
+        <a class="bigphone" href="tel:+13252351200">325-235-1200</a>
+        <p class="lines">Toll free <a class="nw" href="tel:+18007655320">800-765-5320</a>. Fax <span class="nw">325-235-1900</span>.</p>
+
+        <dl class="facts">
+          <dt>Office</dt>
+          <dd><a href="mailto:office@harpvending.com">office@harpvending.com</a></dd>
+          <dt>Shop</dt>
+          <dd><a href="mailto:shop@harpvending.com">shop@harpvending.com</a></dd>
+          <dt>Ronny Jr.</dt>
+          <dd><a href="mailto:ronnyjr@harpvending.com">ronnyjr@harpvending.com</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap foot-row">
+    <p class="mark"><span class="mark-script">Harp Vending</span><span class="mark-inc">Inc.</span></p>
+    <p>Serving West Texas since 1953. 2300 E. Broadway, Sweetwater, Texas.</p>
+    <p><a href="https://www.facebook.com/pages/Harp-Vending/274710608328">Harp Vending on Facebook</a></p>
+  </div>
+</footer>
+
+<div class="callbar on-dark">
+  <a href="tel:+13252351200"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 325-235-1200</a>
+</div>
+</div>
+</body>
+</html>

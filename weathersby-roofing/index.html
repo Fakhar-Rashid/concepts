@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Weathersby Roofing, Inc. | Homepage concept</title>
+<meta name="description" content="Weathersby Roofing, Inc. Serving Abilene and the Big Country since 1973. Call (325) 690-0995 for a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,75..100,400..800;1,75..100,400..600&family=Rokkitt:wght@400..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --zenith: #1a4789;
+    --sky: #2a62aa;
+    --meet: #4d88ca;          /* top row of their photo, so the page sky runs into it */
+    --caliche: #ebe5d9;
+    --caliche-deep: #ddd5c5;
+    --paper: #fbfaf6;
+    --shingle: #32373a;
+    --text: #272b2e;
+    --muted: #585e62;
+    --ink: #1d4b98;
+    --sun: #f6e7c4;
+    --slab: "Rokkitt", "Rockwell", "Roboto Slab", Georgia, serif;
+    --sans: "Archivo", "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    --wrap: 76rem;
+    --gut: clamp(1.25rem, 4vw, 3.5rem);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--text);
+    background: var(--caliche);
+    font-variation-settings: "wdth" 100;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+  .on-sky :focus-visible, .on-shingle :focus-visible { outline-color: var(--sun); }
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
+  h1, h2, h3 { font-family: var(--slab); font-weight: 800; line-height: 1; margin: 0; letter-spacing: -0.005em; }
+
+  /* concept banner */
+  .concept {
+    font: 400 12px/1.4 var(--sans);
+    color: #4a4f52;
+    background: var(--caliche-deep);
+    padding: 0.55rem var(--gut);
+  }
+  .concept strong { font-weight: 700; color: var(--text); }
+
+  /* ---------- hero: their sky becomes the page ---------- */
+  .hero { background: var(--meet); color: #fff; display: flex; flex-direction: column; }
+  .hero-sky {
+    background: linear-gradient(180deg, var(--zenith) 0%, var(--sky) 74%, var(--meet) 100%);
+    padding-bottom: clamp(2.25rem, 5vw, 3.5rem);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.1rem; padding-bottom: 1.1rem; }
+  .mark { text-decoration: none; font-family: var(--slab); line-height: 1; display: inline-block; }
+  .mark b { font-weight: 800; font-size: 1.6rem; letter-spacing: 0.01em; }
+  .mark span { font-weight: 500; font-size: 1.6rem; }
+  .bar nav { display: flex; align-items: center; gap: 1.75rem; font-weight: 500; font-size: 0.98rem; }
+  .bar nav a { text-decoration: none; padding: 0.5rem 0; }
+  .bar nav a:hover { text-decoration: underline; text-underline-offset: 0.3em; }
+  .bar nav .bar-tel { font-weight: 700; font-variation-settings: "wdth" 88; font-size: 1.1rem; }
+  .hero h1 {
+    font-size: clamp(2.65rem, 6.6vw, 6.1rem);
+    line-height: 0.94;
+    letter-spacing: -0.012em;
+    margin-top: clamp(0.6rem, 6vh, 4.25rem);
+  }
+  .act { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.75rem; margin-top: clamp(1.6rem, 4vh, 2.6rem); }
+  .call {
+    display: inline-flex; flex-direction: column; text-decoration: none;
+    background: var(--paper); color: var(--text);
+    padding: 0.7rem 1.4rem 0.75rem; border-radius: 3px;
+    box-shadow: 0 2px 0 rgba(10, 30, 60, 0.35);
+  }
+  .call small { font: 600 0.95rem/1.2 var(--sans); color: var(--ink); }
+  .call strong { font: 800 2rem/1.05 var(--slab); letter-spacing: 0.01em; }
+  .call:hover { background: #fff; }
+  .call:active { transform: translateY(1px); box-shadow: 0 1px 0 rgba(10, 30, 60, 0.35); }
+  .mail { font-weight: 600; font-size: 1.1rem; text-underline-offset: 0.25em; text-decoration-thickness: 1px; padding: 0.4rem 0; }
+  .hero-ground { position: relative; background: var(--meet); }
+  .hero-ground img {
+    width: 100%; aspect-ratio: 1246 / 640; object-fit: cover; object-position: 50% 0%;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%);
+            mask-image: linear-gradient(180deg, transparent 0%, #000 22%);
+  }
+
+  @media (min-width: 900px) {
+    .hero { min-height: calc(100svh - 2.1rem); }
+    .hero-ground { flex: 1 1 auto; min-height: 21rem; max-height: 64vh; }
+    .hero-ground img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; object-position: 50% 36%; }
+    .hero h1 span { display: block; }
+  }
+
+  /* ---------- section rhythm ---------- */
+  section { padding: clamp(4rem, 9vw, 7.5rem) 0; }
+  .lede { font-size: clamp(1.1rem, 1.5vw, 1.25rem); max-width: 34rem; }
+
+  /* what they do */
+  .work-grid { display: grid; gap: 2.5rem; }
+  .work h2 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); max-width: 13ch; }
+  .work .lede { margin: 1.4rem 0 0; color: var(--muted); }
+  .kinds { list-style: none; margin: 0; padding: 0; columns: 1; column-gap: 3rem; }
+  .kinds li {
+    break-inside: avoid;
+    font: 700 clamp(1.45rem, 2.3vw, 1.95rem)/1.1 var(--slab);
+    padding: 0.8rem 0 0.85rem;
+    border-top: 1px solid rgba(39, 43, 46, 0.22);
+  }
+  .note {
+    margin-top: 2rem; padding: 1.25rem 1.4rem;
+    background: var(--paper); border-left: 4px solid var(--ink);
+    max-width: 36rem;
+  }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 0.4rem; color: var(--muted); font-size: 1rem; }
+  @media (min-width: 900px) {
+    .work-grid { grid-template-columns: 5fr 7fr; gap: 4rem; align-items: start; }
+    .kinds { columns: 2; }
+  }
+
+  /* ---------- the checklist, on the roof ---------- */
+  .ask {
+    color: #f3efe6;
+    background-color: var(--shingle);
+    background-image:
+      linear-gradient(118deg, rgba(255, 236, 200, 0.08) 0%, rgba(255, 236, 200, 0) 55%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='216' height='56'%3E%3Crect x='72' width='72' height='28' fill='%23fff' fill-opacity='.03'/%3E%3Crect x='144' width='72' height='28' fill='%23000' fill-opacity='.08'/%3E%3Crect x='36' y='28' width='72' height='28' fill='%23000' fill-opacity='.06'/%3E%3Crect x='180' y='28' width='36' height='28' fill='%23fff' fill-opacity='.035'/%3E%3Crect y='28' width='36' height='28' fill='%23fff' fill-opacity='.035'/%3E%3Crect width='216' height='4' fill='%23000' fill-opacity='.2'/%3E%3Crect y='28' width='216' height='4' fill='%23000' fill-opacity='.2'/%3E%3Crect y='27' width='216' height='1' fill='%23fff' fill-opacity='.06'/%3E%3Crect y='55' width='216' height='1' fill='%23fff' fill-opacity='.06'/%3E%3Cpath d='M72.75 4v24M144.75 4v24M.75 4v24M36.75 32v24M108.75 32v24M180.75 32v24' stroke='%23000' stroke-opacity='.42' stroke-width='1.5'/%3E%3C/svg%3E");
+  }
+  .ask-grid { display: grid; gap: 2.5rem; }
+  .ask h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); line-height: 1.02; color: #fff; }
+  .ask .lede { margin-top: 1.4rem; color: #d9d4ca; }
+  .sheet {
+    background: var(--paper); color: var(--text);
+    padding: clamp(1.4rem, 4vw, 3rem);
+    box-shadow: 0 1px 0 rgba(0,0,0,.3), 0 18px 40px -18px rgba(0,0,0,.6);
+    border-radius: 2px;
+  }
+  .sheet-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem;
+    font-size: 0.9rem; color: var(--muted);
+    padding-bottom: 0.9rem; border-bottom: 2px solid var(--text);
+  }
+  .sheet-head b { font-family: var(--slab); font-size: 1.15rem; color: var(--text); }
+  .qs { list-style: none; margin: 0; padding: 0; }
+  .q { display: grid; grid-template-columns: 2.25rem 1fr; column-gap: 1rem; padding: 1.15rem 0 1.2rem; border-bottom: 1px solid rgba(39,43,46,.16); }
+  .box { position: relative; width: 1.5rem; height: 1.5rem; border: 2px solid var(--text); border-radius: 2px; margin-top: 0.15rem; }
+  .box svg { position: absolute; left: -2px; top: -12px; width: 2.1rem; height: 2.1rem; overflow: visible; }
+  .box path { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 44; stroke-dashoffset: 0; }
+  .q h3 { font: 600 1.08rem/1.35 var(--sans); }
+  .a { margin: 0.35rem 0 0; color: var(--ink); font-weight: 500; font-style: italic; font-size: 1.05rem; }
+  .a-more { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.98rem; }
+  .q.open .blank { margin: 0.55rem 0 0; color: var(--muted); font-size: 0.98rem; border-top: 1.5px dashed rgba(39,43,46,.32); padding-top: 0.35rem; max-width: 26rem; }
+  .sheet-foot { margin: 1.6rem 0 0; font: 700 1.35rem/1.25 var(--slab); }
+  .sheet-foot a { color: var(--ink); text-underline-offset: 0.18em; white-space: nowrap; }
+  @media (min-width: 900px) {
+    .ask-grid { grid-template-columns: 5fr 7fr; gap: 4.5rem; align-items: start; }
+    .ask-intro { position: sticky; top: 2rem; }
+  }
+  /* pen-stroke draw, only when JS is on and motion is welcome */
+  @media (prefers-reduced-motion: no-preference) {
+    .js .sheet .box path { stroke-dashoffset: 44; transition: stroke-dashoffset .45s cubic-bezier(.6,.05,.3,1); }
+    .js .sheet.inked .box path { stroke-dashoffset: 0; }
+    .js .sheet.inked .q:nth-child(2) .box path { transition-delay: .25s; }
+    .js .sheet.inked .q:nth-child(3) .box path { transition-delay: .5s; }
+    .js .sheet.inked .q:nth-child(7) .box path { transition-delay: .75s; }
+  }
+
+  /* ---------- their past work ---------- */
+  .past h2 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); }
+  .past .lede { margin: 0.9rem 0 0; color: var(--muted); }
+  .wall { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-flow: dense; gap: 0.5rem; margin-top: 2.5rem; }
+  .wall figure { position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; background: var(--caliche-deep); }
+  .wall img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .wall .big { grid-column: span 2; grid-row: span 2; }
+  .wall .wide { grid-column: span 2; aspect-ratio: 2 / 1; }
+  @media (min-width: 760px) {
+    .wall { grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+    /* spanning tiles take the height of their row neighbours */
+    .wall .big, .wall .wide { aspect-ratio: auto; }
+  }
+
+  /* ---------- certifications ---------- */
+  .creds { background: var(--paper); }
+  .creds-grid { display: grid; gap: 2rem; }
+  .creds h2 { font-size: clamp(2rem, 3.6vw, 3rem); max-width: 12ch; }
+  .roll { margin: 0; }
+  .roll div { display: grid; gap: 0.15rem 2rem; padding: 1rem 0; border-top: 1px solid rgba(39,43,46,.2); }
+  .roll div:last-child { border-bottom: 1px solid rgba(39,43,46,.2); }
+  .roll dt { font: 700 1.5rem/1.15 var(--slab); }
+  .roll dd { margin: 0; color: var(--muted); }
+  @media (min-width: 760px) {
+    .roll div { grid-template-columns: 1.1fr 1fr; align-items: baseline; }
+  }
+  @media (min-width: 900px) {
+    .creds-grid { grid-template-columns: 4fr 7fr; gap: 4.5rem; }
+  }
+
+  /* ---------- contact: back under the sky ---------- */
+  .contact { padding: 0; color: #fff; background: var(--meet-01, #3370b8); }
+  .contact-sky {
+    background: linear-gradient(180deg, var(--zenith) 0%, #275da4 70%, #3370b8 100%);
+    padding: clamp(4rem, 9vw, 7rem) 0 clamp(2rem, 4vw, 3rem);
+  }
+  .contact h2 { font-size: clamp(2.2rem, 4.6vw, 4rem); max-width: 16ch; line-height: 0.98; }
+  .big-tel {
+    display: inline-block; margin-top: 1.75rem; text-decoration: none;
+    font: 800 clamp(2.6rem, 7vw, 5.4rem)/1 var(--slab); letter-spacing: 0.01em;
+    border-bottom: 3px solid rgba(255,255,255,.55); padding-bottom: 0.2rem;
+  }
+  .big-tel:hover { border-bottom-color: #fff; }
+  .contact .free { margin: 0.9rem 0 0; font-size: 1.15rem; color: #e8eef7; }
+  .reach { display: grid; gap: 1.5rem; margin-top: 2.75rem; font-size: 1.05rem; }
+  .reach h3 { font: 600 0.98rem/1.3 var(--sans); color: #d4e0f0; margin-bottom: 0.3rem; }
+  .reach p { margin: 0; }
+  .reach a { text-underline-offset: 0.22em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+  .contact-ground { background: #3370b8; }
+  .contact-ground img {
+    width: 100%; aspect-ratio: 1258 / 470; object-fit: cover; object-position: 50% 72%;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 30%);
+            mask-image: linear-gradient(180deg, transparent 0%, #000 30%);
+  }
+  @media (min-width: 760px) {
+    .reach { grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 4rem; }
+  }
+
+  footer { background: var(--shingle); color: #cfcac0; font-size: 0.95rem; padding: 1.5rem 0 1.6rem; }
+  footer p { margin: 0; }
+  footer b { font-family: var(--slab); color: #fff; font-size: 1.1rem; }
+
+  /* phone call bar, shown once the hero button has scrolled away (JS only) */
+  .callbar { display: none; }
+  @media (max-width: 759px) {
+    .js .callbar {
+      display: flex; position: fixed; left: 0.75rem; right: 0.75rem; bottom: max(0.75rem, env(safe-area-inset-bottom));
+      z-index: 20; justify-content: center; align-items: baseline; gap: 0.6rem;
+      background: var(--ink); color: #fff; text-decoration: none;
+      padding: 0.95rem 1rem; border-radius: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,.25), 0 6px 20px rgba(0,0,0,.35);
+      font-weight: 600; transform: translateY(160%); visibility: hidden;
+    }
+    .js .callbar b { font: 800 1.35rem/1 var(--slab); letter-spacing: .01em; }
+    .js .callbar.show { transform: none; visibility: visible; }
+    .bar nav { display: none; }
+    .mark b, .mark span { font-size: 1.35rem; }
+    .call { width: 100%; }
+    .kinds li { font-size: 1.32rem; padding: 0.62rem 0 0.66rem; }
+    .work-grid { gap: 2rem; }
+    .bar { padding-bottom: 0.4rem; }
+    .hero h1 { margin-top: 0.9rem; }
+    .sheet { padding: 1.3rem 1.15rem 1.5rem; }
+    .q { grid-template-columns: 1.6rem 1fr; column-gap: 0.85rem; }
+    .box { width: 1.35rem; height: 1.35rem; }
+    .box svg { width: 1.95rem; height: 1.95rem; top: -11px; }
+    .creds h2 { max-width: none; }
+    footer { padding-bottom: 5.5rem; }
+  }
+  @media (max-width: 759px) and (prefers-reduced-motion: no-preference) {
+    .js .callbar { transition: transform .3s ease, visibility .3s; }
+  }
+  @media (min-width: 760px) and (max-width: 899px) {
+    .bar nav a:not(.bar-tel) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+<!-- Microsoft Clarity: anonymous visit stats for this concept -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zadcpfjdhj");
+</script>
+</head>
+<body>
+<div class="concept"><strong>Homepage concept</strong> prepared for Weathersby Roofing, Inc. by Fakhar Rashid. This is a design preview, not the live website, and it is not affiliated with or approved by Weathersby Roofing, Inc. The photos are not Fakhar Rashid's property. They are from the business's current website and are used only for this preview.</div>
+
+<header class="hero on-sky" id="top">
+  <div class="hero-sky">
+    <div class="wrap">
+      <div class="bar">
+        <a class="mark" href="#top" aria-label="Weathersby Roofing, Inc."><b>Weathersby</b> <span>Roofing, Inc.</span></a>
+        <nav aria-label="Page sections">
+          <a href="#questions">Before you sign</a>
+          <a href="#past-work">Past work</a>
+          <a href="#contact">Contact</a>
+          <a class="bar-tel" href="tel:+13256900995">(325) 690-0995</a>
+        </nav>
+      </div>
+      <h1><span>Serving Abilene and the</span> <span>Big&nbsp;Country since&nbsp;1973.</span></h1>
+      <div class="act" id="hero-act">
+        <a class="call" href="tel:+13256900995"><small>Call for a free estimate</small><strong>(325) 690-0995</strong></a>
+        <a class="mail" href="mailto:russell@weathersbyroofinginc.com">Or send us an email</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ground">
+    <img src="images/roof-04.jpg" width="1246" height="722" alt="A large stone house in morning sun with grey composition shingle gables and a copper-coloured metal roof over the front porch, under a clear blue sky." fetchpriority="high">
+  </div>
+</header>
+
+<main>
+  <section class="work" aria-labelledby="work-h">
+    <div class="wrap work-grid">
+      <div>
+        <h2 id="work-h">Today’s roofing systems deserve a competent professional.</h2>
+        <p class="lede">Weathersby Roofing does all types of roofing, from new construction to patching an old roof.</p>
+      </div>
+      <div>
+        <ul class="kinds">
+          <li>Metal roofs</li>
+          <li>All types of composition roofing</li>
+          <li>Roof coatings</li>
+          <li>New construction</li>
+          <li>Reroofing</li>
+          <li>Redecking</li>
+          <li>Patching</li>
+          <li>Roof ventilation</li>
+        </ul>
+        <div class="note">
+          <p>UL 2218 impact-resistant products may qualify for substantial homeowner insurance discounts.</p>
+          <p>Ask about them when you call for your estimate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ask on-shingle" id="questions" aria-labelledby="ask-h">
+    <div class="wrap ask-grid">
+      <div class="ask-intro">
+        <h2 id="ask-h">Questions you need to ask a roofing contractor before signing a contract</h2>
+        <p class="lede">Ask any roofer these before you sign, including us. The ones we can answer in writing are checked. Ask us the others when you call.</p>
+      </div>
+      <div class="sheet" id="sheet">
+        <div class="sheet-head"><b>Weathersby Roofing, Inc.</b><span>2310 Oak Street, Abilene, TX 79602</span></div>
+        <ol class="qs">
+          <li class="q">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M5 18.5c2.6 2 4.9 4.6 6.9 7.9C15.6 17.6 21.4 9.8 31 3"/></svg></span>
+            <div>
+              <h3>How long have you been in business?</h3>
+              <p class="a">Since 1973. Rated A+ by the Better Business Bureau since 1993.</p>
+            </div>
+          </li>
+          <li class="q">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M5 18.5c2.6 2 4.9 4.6 6.9 7.9C15.6 17.6 21.4 9.8 31 3"/></svg></span>
+            <div>
+              <h3>Who owns your business, and for how long have they owned it?</h3>
+              <p class="a">Russel Weathersby is the owner.</p>
+              <p class="a-more">For how long: ask us when you call.</p>
+            </div>
+          </li>
+          <li class="q">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M5 18.5c2.6 2 4.9 4.6 6.9 7.9C15.6 17.6 21.4 9.8 31 3"/></svg></span>
+            <div>
+              <h3>How local is your business?</h3>
+              <p class="a">2310 Oak Street, Abilene. Serving Abilene and the Big Country since 1973, and a member of the Big Country Home Builders Association.</p>
+            </div>
+          </li>
+          <li class="q open">
+            <span class="box" aria-hidden="true"></span>
+            <div>
+              <h3>What past customers can I talk to?</h3>
+              <p class="blank">Ask us when you call. Some of our past work is <a href="#past-work">pictured below</a>.</p>
+            </div>
+          </li>
+          <li class="q open">
+            <span class="box" aria-hidden="true"></span>
+            <div>
+              <h3>When would you be able to schedule my job?</h3>
+              <p class="blank">Ask us when you call.</p>
+            </div>
+          </li>
+          <li class="q open">
+            <span class="box" aria-hidden="true"></span>
+            <div>
+              <h3>How long will my project take?</h3>
+              <p class="blank">Ask us when you call.</p>
+            </div>
+          </li>
+          <li class="q">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M5 18.5c2.6 2 4.9 4.6 6.9 7.9C15.6 17.6 21.4 9.8 31 3"/></svg></span>
+            <div>
+              <h3>Do you have proper licensing and certification? Insurance?</h3>
+              <p class="a">Certified by Owens Corning, Malarkey, GAF and CertainTeed, and a member of the Roofing Contractors Association of Texas.</p>
+              <p class="a-more">Licensing and insurance: ask us when you call.</p>
+            </div>
+          </li>
+          <li class="q open">
+            <span class="box" aria-hidden="true"></span>
+            <div>
+              <h3>Is a building permit required for my project and, if so, will you be pulling one?</h3>
+              <p class="blank">Ask us when you call.</p>
+            </div>
+          </li>
+          <li class="q open">
+            <span class="box" aria-hidden="true"></span>
+            <div>
+              <h3>Will you provide me written warranties both for your workmanship and the product you will be installing?</h3>
+              <p class="blank">Ask us when you call.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="sheet-foot">Ready to talk about your roofing project? Call us today at <a href="tel:+13256900995">(325) 690-0995</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="past" id="past-work" aria-labelledby="past-h">
+    <div class="wrap">
+      <h2 id="past-h">Example projects</h2>
+      <p class="lede">Pictures of some of our past work.</p>
+      <div class="wall">
+        <figure class="big"><img src="images/roof-07.jpg" width="1277" height="758" loading="lazy" alt="A steep grey shingle roof with a small dormer over a brick and stone house."></figure>
+        <figure><img src="images/roof-02.jpg" width="1277" height="799" loading="lazy" alt="A two-storey stone house with a red tile roof, a chimney and a balcony."></figure>
+        <figure><img src="images/roof-12.jpg" width="1277" height="799" loading="lazy" alt="A pale limestone house with an orange tile roof and an arched entry."></figure>
+        <figure><img src="images/roof-06.jpg" width="1277" height="799" loading="lazy" alt="Brown shingle roof with several gables over a stone and stucco house."></figure>
+        <figure><img src="images/roof-05.jpg" width="1277" height="799" loading="lazy" alt="A new stone house with a dark grey shingle roof and a stone chimney."></figure>
+        <figure class="wide"><img src="images/roof-01.jpg" width="1258" height="661" loading="lazy" alt="A long single-storey stucco house with a red tile roof."></figure>
+        <figure><img src="images/roof-03.jpg" width="1278" height="724" loading="lazy" alt="A stone house with a brown tile roof behind a wide lawn."></figure>
+        <figure><img src="images/roof-11.jpg" width="1265" height="763" loading="lazy" alt="A stone and brick house with dark shingle gables and a curved driveway."></figure>
+        <figure><img src="images/roof-09.jpg" width="1275" height="686" loading="lazy" alt="A large hip roof in grey shingles over a brick and stone house."></figure>
+        <figure><img src="images/roof-10.jpg" width="1268" height="734" loading="lazy" alt="A stone house with grey shingle gables and a metal roof over the porch."></figure>
+        <figure><img src="images/roof-08.jpg" width="1277" height="799" loading="lazy" alt="A brick house with a grey shingle roof and a two-car garage."></figure>
+        <figure><img src="images/roof-04.jpg" width="1246" height="722" loading="lazy" alt="A stone house with grey shingle gables in morning sun."></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="creds" aria-labelledby="creds-h">
+    <div class="wrap creds-grid">
+      <h2 id="creds-h">Certifications and memberships</h2>
+      <dl class="roll">
+        <div><dt>Owens Corning</dt><dd>Preferred Contractor</dd></div>
+        <div><dt>Malarkey</dt><dd>Certified Residential Contractor</dd></div>
+        <div><dt>GAF</dt><dd>Certified Roofer</dd></div>
+        <div><dt>CertainTeed</dt><dd>Select ShingleMaster</dd></div>
+        <div><dt>Roofing Contractors Association of Texas</dt><dd>Member</dd></div>
+        <div><dt>Big Country Home Builders Association</dt><dd>Member</dd></div>
+        <div><dt>Better Business Bureau</dt><dd>Rated A+ since 1993</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact on-sky" id="contact" aria-labelledby="contact-h">
+    <div class="contact-sky">
+      <div class="wrap">
+        <h2 id="contact-h">Ready to talk about your roofing project?</h2>
+        <a class="big-tel" href="tel:+13256900995">(325) 690-0995</a>
+        <p class="free">Call us today for a free estimate.</p>
+        <div class="reach">
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:russell@weathersbyroofinginc.com">russell@weathersbyroofinginc.com</a></p>
+          </div>
+          <div>
+            <h3>Address</h3>
+            <p>2310 Oak Street<br>Abilene, TX 79602</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=2310+Oak+Street%2C+Abilene%2C+TX+79602">Get directions</a></p>
+          </div>
+          <div>
+            <h3>Owner</h3>
+            <p>Russel Weathersby</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-ground">
+      <img src="images/roof-01.jpg" width="1258" height="661" loading="lazy" alt="A long, low stucco house with a red tile roof under a wide clear sky.">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Weathersby Roofing, Inc.</b> Serving Abilene and the Big Country since 1973.</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+13256900995" aria-label="Call Weathersby Roofing at (325) 690-0995">Call <b>(325) 690-0995</b></a>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    var sheet = document.getElementById('sheet');
+    var act = document.getElementById('hero-act');
+    var bar = document.querySelector('.callbar');
+    if (!('IntersectionObserver' in window)) { sheet.classList.add('inked'); return; }
+    new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { sheet.classList.add('inked'); obs.disconnect(); }
+      });
+    }, { rootMargin: '0px 0px -25% 0px' }).observe(sheet);
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var past = !e.isIntersecting && e.boundingClientRect.top < 0;
+        bar.classList.toggle('show', past);
+      });
+    }).observe(act);
+  })();
+</script>
+</body>
+</html>

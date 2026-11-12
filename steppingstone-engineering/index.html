@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Steppingstone Engineering, Inc. | Homepage concept</title>
+<meta name="description" content="Steppingstone Engineering, Inc., Cincinnati, Ohio. Professionals supporting laboratory R&amp;D and pilot process operations: engineering and design, chemical and process safety, R&amp;D support services and staffing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,100..800&amp;display=swap">
+<style>
+:root{
+  --paper:#F2F4F0;
+  --paper-2:#E5E9E3;
+  --ink:#161A1B;
+  --ink-2:#4B5451;
+  --rule:#AEB8B2;
+  --grid:#E3E8E2;
+  --signal:#1D7A4C;
+  --signal-dark:#145C39;
+  --hl:rgba(38,170,96,.30);
+  --sans:"Archivo","Arial Narrow",Arial,sans-serif;
+  --mono:"Martian Mono",ui-monospace,Consolas,monospace;
+  --pad:44px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:18px;line-height:1.55;font-weight:400}
+img,svg{display:block}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:600;font-stretch:72%;line-height:1.02;letter-spacing:-.005em}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* concept banner */
+.concept{font-size:12.5px;line-height:1.45;color:var(--ink-2);background:var(--paper-2);padding:8px var(--pad);border-bottom:1px solid var(--rule)}
+.concept strong{color:var(--ink);font-weight:600}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:40px;padding:0 var(--pad);height:66px}
+.wordmark{text-decoration:none;font-size:21px;line-height:1;white-space:nowrap;font-stretch:78%}
+.wordmark b{font-weight:700}
+.wordmark span{font-weight:400;color:var(--ink-2)}
+.top nav{display:flex;gap:28px;margin-left:auto}
+.top nav a{text-decoration:none;font-size:16px;color:var(--ink-2);padding:8px 0}
+.top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.top-call{font-weight:600;text-decoration:none;font-size:17px;padding:10px 0;font-variant-numeric:tabular-nums}
+.top-call .lbl{display:none}
+.top-call:hover{color:var(--signal-dark)}
+
+/* hero: drawing sheet */
+.hero{padding:18px 24px 0}
+.sheet{position:relative;border:1px solid var(--ink);padding:20px}
+.zones{position:absolute;display:grid;font-family:var(--mono);font-stretch:75%;font-size:10px;color:var(--ink-2);pointer-events:none}
+.zones span{position:relative;display:flex;align-items:center;justify-content:center}
+.z-top,.z-bot{left:20px;right:20px;height:20px;grid-template-columns:repeat(8,1fr)}
+.z-top{top:0}.z-bot{bottom:0}
+.z-top span+span::before,.z-bot span+span::before{content:"";position:absolute;left:0;width:0;height:7px;border-left:1px solid var(--ink)}
+.z-top span+span::before{bottom:0}
+.z-bot span+span::before{top:0}
+.z-l,.z-r{top:20px;bottom:20px;width:20px;grid-template-rows:repeat(4,1fr)}
+.z-l{left:0}.z-r{right:0}
+.z-l span+span::before,.z-r span+span::before{content:"";position:absolute;top:0;height:0;width:7px;border-top:1px solid var(--ink)}
+.z-l span+span::before{right:0}
+.z-r span+span::before{left:0}
+.frame{position:relative;border:1.5px solid var(--ink);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px;background-position:-1px -1px;overflow:hidden}
+.hero-copy{position:relative;z-index:2;padding:40px 44px 0}
+.hero h1{font-size:clamp(2.2rem,4.45vw,4rem);font-weight:620;font-stretch:70%;line-height:1;letter-spacing:-.012em;max-width:13.2em}
+.hero .lede{margin-top:26px;max-width:31em;font-size:clamp(17px,1.3vw,19px);color:var(--ink-2)}
+.cta{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;background:var(--signal);color:#fff;text-decoration:none;font-weight:600;font-size:18px;border-radius:2px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.btn:hover{background:var(--signal-dark)}
+.cta .alt{font-size:16px;color:var(--ink-2)}
+.cta .alt a{color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.cta .alt a:hover{color:var(--signal-dark)}
+.drawing{margin:0;overflow:hidden}
+.pid{width:100%;height:auto}
+@media (min-width:1280px){
+  .hero-copy{position:absolute;top:0;left:0;right:0}
+}
+@media (max-width:1279px){
+  .drawing{margin-top:28px}
+  .pid{width:140%;margin-left:-40%}
+}
+
+/* shared drawing strokes */
+.dwg .p{fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linejoin:round}
+.dwg .u{fill:none;stroke:var(--ink);stroke-width:1.15;stroke-linejoin:round}
+.dwg .e{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.dwg .v{fill:var(--paper);stroke:var(--ink);stroke-width:1.4;stroke-linejoin:round}
+.dwg .t{fill:none;stroke:var(--ink);stroke-width:1}
+.dwg .s{fill:none;stroke:var(--ink-2);stroke-width:.8}
+.dwg .i{fill:var(--paper);stroke:var(--ink);stroke-width:1.3}
+.dwg .g{fill:none;stroke:var(--ink);stroke-width:1.1;stroke-dasharray:5 3.5}
+.dwg .a{fill:var(--ink);stroke:none}
+.dwg text{font-family:var(--mono);font-stretch:75%;fill:var(--ink);font-size:10px;font-weight:400}
+.dwg .tb{font-size:9.5px;text-anchor:middle}
+.dwg .te{font-size:12px;font-weight:600;text-anchor:middle}
+.dwg .tn{font-size:9.5px;fill:var(--ink-2);text-anchor:middle}
+.dwg .tu{font-size:9.5px;fill:var(--ink-2)}
+.dwg .m{text-anchor:middle}
+.pid .hl{fill:none;stroke:var(--hl);stroke-width:15;stroke-linejoin:round;mix-blend-mode:multiply}
+
+/* draw-in, only when JS adds .animate and motion is allowed */
+@media (prefers-reduced-motion:no-preference){
+  .animate .pid .draw path{stroke-dasharray:1 1;stroke-dashoffset:1;animation:plot .8s cubic-bezier(.4,0,.2,1) forwards}
+  .animate .pid .fade > *{opacity:0;animation:show .5s ease-out forwards}
+  .animate .pid .hl{stroke-dasharray:1 1;stroke-dashoffset:1;animation:plot 1.3s 1.75s cubic-bezier(.55,0,.35,1) forwards}
+  html{scroll-behavior:smooth}
+}
+@keyframes plot{to{stroke-dashoffset:0}}
+@keyframes show{to{opacity:1}}
+
+/* sections */
+.sec{padding:112px var(--pad) 0}
+.wrap{max-width:1352px}
+.sec h2{font-size:clamp(2.1rem,3.4vw,3.1rem);font-weight:620;font-stretch:70%}
+.sec .intro{margin-top:16px;max-width:36em;color:var(--ink-2)}
+[id]{scroll-margin-top:84px}
+
+/* legend */
+.legend{margin-top:44px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.legend .rows,.legend .scope{margin:0;padding:0;list-style:none}
+.legend-head,.legend .row{display:grid;grid-template-columns:168px minmax(0,.85fr) minmax(0,1.15fr);column-gap:40px}
+.legend-head{font-size:14px;color:var(--ink-2);padding:10px 0;border-bottom:1px solid var(--ink)}
+.legend .row{padding:30px 0;align-items:start}
+.legend .row+.row{border-top:1px solid var(--rule)}
+.legend .sym{width:132px;height:110px;margin-left:4px}
+.legend h3{font-size:clamp(1.6rem,2.3vw,2.05rem);font-weight:600}
+.legend .symname{margin-top:12px;font-family:var(--mono);font-stretch:75%;font-size:12.5px;color:var(--ink-2);line-height:1.4}
+.legend .scope{padding-top:6px;font-size:19px;line-height:1.5}
+.legend .scope li+li{margin-top:6px}
+
+/* approach */
+.approach .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:56px}
+.approach .belief{font-size:clamp(1.7rem,2.6vw,2.4rem);font-weight:500;font-stretch:76%;line-height:1.14;max-width:20em}
+.approach .body{margin-top:26px;max-width:34em;font-size:19px}
+.approach h3{margin-top:44px;font-size:20px;font-stretch:80%;font-weight:650}
+.approach .mission{margin-top:10px;max-width:36em;font-size:19px;color:var(--ink-2)}
+
+/* clients */
+.clients .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:56px}
+.client-cols{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.client-cols h3{font-size:16px;font-weight:500;font-stretch:90%;color:var(--ink-2);padding-bottom:10px;border-bottom:1px solid var(--ink);line-height:1.3}
+.client-cols ul{margin:0;padding:0;list-style:none}
+.client-cols li{font-size:clamp(1.25rem,1.7vw,1.5rem);font-stretch:84%;font-weight:500;line-height:1.25;padding:14px 0;border-bottom:1px solid var(--rule)}
+
+/* contact: title block */
+.contact{padding-bottom:56px}
+.tblock{margin-top:40px;border:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr)}
+.tblock > div{padding:18px 22px 22px;border-color:var(--ink);border-style:solid;border-width:0}
+.tb-label{display:block;font-size:13px;color:var(--ink-2);margin-bottom:8px;line-height:1.2}
+.tb-name{grid-column:1 / span 2;border-right-width:1px !important;border-bottom-width:1px !important}
+.tb-word{font-size:clamp(2rem,3.6vw,3.3rem);font-weight:700;font-stretch:68%;line-height:.98;letter-spacing:-.01em}
+.tb-word span{font-weight:400}
+.tb-sub{margin-top:12px;font-size:16px;color:var(--ink-2)}
+.tb-phone{border-bottom-width:1px !important;background:var(--paper-2)}
+.tb-phone a{display:inline-block;font-size:clamp(1.9rem,3vw,2.6rem);font-weight:650;font-stretch:76%;text-decoration:none;line-height:1.1;font-variant-numeric:tabular-nums;padding:4px 0}
+.tb-phone a:hover{color:var(--signal-dark)}
+.tb-phone .call-note{margin-top:6px;font-size:15px;color:var(--ink-2)}
+.tb-addr{border-right-width:1px !important;border-bottom-width:1px !important}
+.tb-addr address{font-style:normal;font-size:20px;line-height:1.4}
+.tb-addr a{display:inline-block;margin-top:10px;font-size:16px;color:var(--signal-dark);text-underline-offset:4px;padding:4px 0}
+.tb-email{grid-column:2 / span 2;border-bottom-width:1px !important}
+.tb-email a{font-size:clamp(1.25rem,2vw,1.75rem);font-weight:500;font-stretch:84%;text-underline-offset:5px;text-decoration-thickness:1px;overflow-wrap:anywhere;padding:4px 0;display:inline-block}
+.tb-email a:hover{color:var(--signal-dark)}
+.tb-foot{grid-column:1 / -1;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink-2);padding:10px 22px !important}
+
+/* tablet */
+@media (max-width:980px){
+  :root{--pad:28px}
+  .top nav{display:none}
+  .top-call{margin-left:auto}
+  .legend-head{display:none}
+  .legend .row{grid-template-columns:110px minmax(0,1fr);column-gap:24px;row-gap:14px}
+  .legend .sym{width:96px;height:80px;margin-left:0}
+  .legend .scope{grid-column:2}
+  .approach .wrap,.clients .wrap{grid-template-columns:1fr}
+  .approach .wrap > div:last-child,.clients .wrap > div:last-child{margin-top:28px}
+}
+
+/* phone */
+@media (max-width:640px){
+  :root{--pad:18px}
+  body{font-size:17px}
+  .concept{font-size:12px;padding:7px var(--pad)}
+  .top{height:58px;gap:12px}
+  .wordmark{font-size:18px}
+  .wordmark span{display:block;font-size:13.5px;margin-top:3px}
+  .top-call{background:var(--ink);color:var(--paper);padding:0 16px;min-height:44px;display:inline-flex;align-items:center;border-radius:2px;font-size:16px}
+  .top-call:hover{color:var(--paper);background:var(--signal-dark)}
+  .top-call .num{display:none}
+  .top-call .lbl{display:inline}
+  .hero{padding:10px 10px 0}
+  .sheet{padding:12px}
+  .z-top,.z-bot{left:12px;right:12px;height:12px;grid-template-columns:repeat(4,1fr);font-size:8px}
+  .z-top span:nth-child(-n+4),.z-bot span:nth-child(-n+4){display:none}
+  .z-l,.z-r{top:12px;bottom:12px;width:12px;font-size:8px}
+  .z-top span+span::before,.z-bot span+span::before{height:5px}
+  .z-l span+span::before,.z-r span+span::before{width:5px}
+  .z-top span:nth-child(5)::before,.z-bot span:nth-child(5)::before{display:none}
+  .frame{background-size:20px 20px}
+  .hero-copy{padding:22px 18px 0}
+  .hero h1{font-size:2.3rem;line-height:1.02}
+  .hero .lede{margin-top:16px;font-size:17px}
+  .cta{margin-top:20px;gap:12px}
+  .btn{width:100%;justify-content:center;min-height:54px;font-size:18px}
+  .cta .alt{font-size:15.5px}
+  .drawing{margin-top:18px}
+  .pid{width:196%;margin-left:-96%}
+  .sec{padding-top:76px}
+  .legend{margin-top:30px}
+  .legend .row{grid-template-columns:76px minmax(0,1fr);column-gap:16px;padding:24px 0}
+  .legend .sym{width:76px;height:64px}
+  .legend .scope{grid-column:1 / -1;font-size:17.5px;padding-top:0}
+  .legend .symname{font-size:11.5px;margin-top:8px}
+  .client-cols{grid-template-columns:1fr;row-gap:36px}
+  .tblock{grid-template-columns:1fr}
+  .tblock > div{grid-column:auto;border-right-width:0 !important;border-bottom-width:1px !important;padding:16px 16px 18px}
+  .tb-foot{border-bottom-width:0 !important;padding:10px 16px !important}
+  .tb-email a{font-size:17.5px;font-stretch:88%}
+  .tb-word{font-size:2.15rem}
+}
+</style>
+<!-- Microsoft Clarity: anonymous visit stats for this concept -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zadcpfjdhj");
+</script>
+</head>
+<body id="top">
+<div class="concept"><strong>Homepage concept</strong> prepared for Steppingstone Engineering, Inc. by Fakhar Rashid. This is a design preview, not the live website, and it is not affiliated with or approved by Steppingstone Engineering, Inc.</div>
+
+<header class="top">
+  <a class="wordmark" href="#top" aria-label="Steppingstone Engineering, Inc., back to top"><b>Steppingstone</b> <span>Engineering, Inc.</span></a>
+  <nav aria-label="Sections">
+    <a href="#services">What we do</a>
+    <a href="#approach">Our approach</a>
+    <a href="#clients">Clients</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="top-call" href="tel:+15132360385"><span class="num">513-236-0385</span><span class="lbl">Call</span></a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="sheet">
+    <div class="zones z-top" aria-hidden="true"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+    <div class="zones z-bot" aria-hidden="true"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+    <div class="zones z-l" aria-hidden="true"><span>D</span><span>C</span><span>B</span><span>A</span></div>
+    <div class="zones z-r" aria-hidden="true"><span>D</span><span>C</span><span>B</span><span>A</span></div>
+    <div class="frame">
+      <div class="hero-copy">
+        <h1 id="hero-title">Professionals supporting laboratory R&amp;D and pilot process operations.</h1>
+        <p class="lede">Engineering and design, chemical and process safety, R&amp;D support services and staffing, from 642&nbsp;Delta&nbsp;Ave in Cincinnati, Ohio.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+15132360385">Call 513-236-0385</a>
+          <p class="alt">or email <a href="mailto:contact@steppingstoneengineering.com">contact@steppingstoneengineering.com</a></p>
+        </div>
+      </div>
+      <figure class="drawing">
+<svg class="pid dwg" viewBox="0 0 1400 720" role="img" aria-labelledby="pid-t pid-d">
+<title id="pid-t">Piping and instrumentation diagram of a typical pilot process</title>
+<desc id="pid-d">A feed pump sends raw feed through a flow control loop and a steam preheater into a jacketed, agitated reactor with temperature control and a pressure safety valve. A transfer pump moves the reactor contents to a packed distillation column with a condenser, a reflux splitter, a product receiver with an analyzer, and a reboiler. The feed line is marked with a green highlighter, the way a hazard review team marks a study node.</desc>
+<g class="draw">
+  <!-- process piping -->
+  <path class="p" d="M96 646 H174"/>
+  <path class="p" d="M190 630 H580"/>
+  <path class="p" d="M620 630 H700 V300 H800 V364"/>
+  <path class="p" d="M830 560 V620 H944"/>
+  <path class="p" d="M960 604 H1080 V410 H1120"/>
+  <path class="p" d="M1150 136 V76 H1250"/>
+  <path class="p" d="M1270 170 V216"/>
+  <path class="p" d="M1256 230 H1210 V170 H1180"/>
+  <path class="p" d="M1270 244 V294"/>
+  <path class="p" d="M1270 376 V420 H1330"/>
+  <path class="p" d="M1150 614 V650 H1330"/>
+  <path class="p" d="M1250 650 V600"/>
+  <path class="p" d="M1250 560 V532 H1180"/>
+  <path class="p" d="M860 364 V338"/>
+  <path class="p" d="M874 324 H930 V262"/>
+  <!-- utilities -->
+  <path class="u" d="M600 588 V610"/>
+  <path class="u" d="M600 650 V664"/>
+  <path class="u" d="M889 412 H950"/>
+  <path class="u" d="M1030 572 V530 H889"/>
+  <path class="u" d="M1290 70 H1328"/>
+  <path class="u" d="M1328 150 H1290"/>
+  <path class="u" d="M1296 566 H1264"/>
+  <path class="u" d="M1264 594 H1296"/>
+  <!-- P-101 feed pump -->
+  <path class="e" d="M174 646a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"/>
+  <path class="t" d="M179 657 L173 670 H207 L201 657"/>
+  <!-- E-101 preheater -->
+  <path class="e" d="M580 630a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"/>
+  <path class="t" d="M600 610 V614 L590 619 L610 626 L590 633 L610 640 L600 645 V650"/>
+  <!-- R-101 jacketed reactor -->
+  <path class="t" d="M771 400 V540 A59 28 0 0 0 889 540 V400 M771 400 H780 M880 400 H889"/>
+  <path class="e" d="M780 380 A50 20 0 0 1 880 380 V540 A50 20 0 0 1 780 540 Z"/>
+  <path class="s" d="M780 380 H880 M780 540 H880"/>
+  <path class="e" d="M817 318a13 13 0 1 0 26 0a13 13 0 1 0 -26 0"/>
+  <path class="t" d="M830 331 V521"/>
+  <path class="t" style="fill:var(--ink)" d="M830 520 Q820 511 809 515 Q817 525 830 520 Z M830 520 Q840 529 851 525 Q843 515 830 520 Z"/>
+  <path class="t" style="fill:var(--ink)" d="M830 455 Q822 448 813 451 Q820 459 830 455 Z M830 455 Q838 462 847 459 Q840 451 830 455 Z"/>
+  <!-- P-102 transfer pump -->
+  <path class="e" d="M944 620a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"/>
+  <path class="t" d="M949 631 L943 644 H977 L971 631"/>
+  <!-- C-101 packed column -->
+  <path class="e" d="M1120 150 A30 14 0 0 1 1180 150 V600 A30 14 0 0 1 1120 600 Z"/>
+  <path class="s" d="M1120 150 H1180 M1120 600 H1180"/>
+  <path class="t" d="M1120 190 H1180 V340 H1120 Z M1120 190 L1180 340 M1180 190 L1120 340"/>
+  <path class="t" d="M1120 440 H1180 V520 H1120 Z M1120 440 L1180 520 M1180 440 L1120 520"/>
+  <!-- E-102 condenser -->
+  <path class="e" d="M1250 60 A20 10 0 0 1 1290 60 V160 A20 10 0 0 1 1250 160 Z"/>
+  <path class="s" d="M1250 66 H1290 M1250 154 H1290 M1262 66 V154 M1270 66 V154 M1278 66 V154"/>
+  <!-- V-102 receiver -->
+  <path class="e" d="M1250 304 A20 10 0 0 1 1290 304 V366 A20 10 0 0 1 1250 366 Z"/>
+  <path class="s" d="M1250 304 H1290 M1250 366 H1290"/>
+  <!-- E-103 reboiler -->
+  <path class="e" d="M1230 580a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"/>
+  <path class="t" d="M1264 566 L1240 572 L1260 580 L1240 588 L1264 594"/>
+  <!-- off-sheet connectors -->
+  <path class="e" d="M20 634 H84 L96 646 L84 658 H20 Z"/>
+  <path class="e" d="M1330 408 H1380 L1392 420 L1380 432 H1330 Z"/>
+  <path class="e" d="M1330 638 H1380 L1392 650 L1380 662 H1330 Z"/>
+  <!-- valves -->
+  <path class="v" d="M125 639 L145 653 V639 L125 653 Z"/>
+  <path class="v" d="M823 580 H837 L823 600 H837 Z"/>
+  <path class="v" d="M448 622 L472 638 V622 L448 638 Z"/>
+  <path class="t" d="M460 630 V610"/>
+  <path class="v" d="M447 610 A13 13 0 0 1 473 610 Z"/>
+  <path class="v" d="M978 522 L1002 538 V522 L978 538 Z"/>
+  <path class="t" d="M990 530 V512"/>
+  <path class="v" d="M977 512 A13 13 0 0 1 1003 512 Z"/>
+  <path class="v" d="M852 338 H868 L860 324 Z"/>
+  <path class="v" d="M874 316 V332 L860 324 Z"/>
+  <path class="t" d="M860 324 V316 L855 313 L865 309 L855 305 L865 301 L860 298 V294 M854 294 H866"/>
+  <path class="v" d="M1262 216 H1278 L1270 230 Z"/>
+  <path class="v" d="M1262 244 H1278 L1270 230 Z"/>
+  <path class="v" d="M1256 222 V238 L1270 230 Z"/>
+  <path class="t" d="M1270 230 H1288"/>
+  <path class="v" d="M1288 223 H1302 V237 H1288 Z"/>
+  <!-- flow element and instrument process connections -->
+  <path class="p" d="M297 620 V640 M303 620 V640"/>
+  <path class="t" d="M300 620 V596 M660 630 V611 M780 388 H762 M880 462 H905 M1120 265 H1097 M1120 165 H1097 M1305 420 V446"/>
+  <!-- instrument bubbles -->
+  <path class="i" d="M285 581a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="i" d="M365 566 H395 V596 H365 Z"/>
+  <path class="i" d="M365 581a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="t" d="M365 581 H395"/>
+  <path class="i" d="M645 596a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="i" d="M732 388a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="i" d="M905 462a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="i" d="M975 447 H1005 V477 H975 Z"/>
+  <path class="i" d="M975 462a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="t" d="M975 462 H1005"/>
+  <path class="i" d="M1067 265a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="i" d="M1067 165a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+  <path class="i" d="M1290 461a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+</g>
+<g class="fade">
+  <!-- signal lines -->
+  <path class="g" d="M315 581 H365"/>
+  <path class="g" d="M395 581 H460 V597"/>
+  <path class="g" d="M935 462 H975"/>
+  <path class="g" d="M990 477 V499"/>
+  <!-- flow arrows -->
+  <path class="a" d="M106 642 L114 646 L106 650 Z"/>
+  <path class="a" d="M244 626 L252 630 L244 634 Z"/>
+  <path class="a" d="M524 626 L532 630 L524 634 Z"/>
+  <path class="a" d="M696 466 L700 458 L704 466 Z"/>
+  <path class="a" d="M754 296 L762 300 L754 304 Z"/>
+  <path class="a" d="M1026 600 L1034 604 L1026 608 Z"/>
+  <path class="a" d="M1076 506 L1080 498 L1084 506 Z"/>
+  <path class="a" d="M1196 72 L1204 76 L1196 80 Z"/>
+  <path class="a" d="M1202 166 L1194 170 L1202 174 Z"/>
+  <path class="a" d="M1266 264 L1270 272 L1274 264 Z"/>
+  <path class="a" d="M1316 416 L1324 420 L1316 424 Z"/>
+  <path class="a" d="M1296 646 L1304 650 L1296 654 Z"/>
+  <path class="a" d="M1246 626 L1250 618 L1254 626 Z"/>
+  <path class="a" d="M926 270 L930 262 L934 270 Z"/>
+  <path class="a" d="M596 596 L600 604 L604 596 Z"/>
+  <path class="a" d="M596 658 L600 666 L604 658 Z"/>
+  <path class="a" d="M912 526 L904 530 L912 534 Z"/>
+  <path class="a" d="M944 408 L952 412 L944 416 Z"/>
+  <path class="a" d="M1306 146 L1298 150 L1306 154 Z"/>
+  <path class="a" d="M1322 66 L1330 70 L1322 74 Z"/>
+  <path class="a" d="M1286 562 L1278 566 L1286 570 Z"/>
+  <path class="a" d="M1290 590 L1298 594 L1290 598 Z"/>
+  <!-- instrument tags -->
+  <text class="tb" x="300" y="579">FT</text><text class="tb" x="300" y="591">101</text>
+  <text class="tb" x="380" y="577">FIC</text><text class="tb" x="380" y="593">101</text>
+  <text class="tb" x="660" y="594">TI</text><text class="tb" x="660" y="606">102</text>
+  <text class="tb" x="747" y="386">PI</text><text class="tb" x="747" y="398">103</text>
+  <text class="tb" x="920" y="460">TT</text><text class="tb" x="920" y="472">104</text>
+  <text class="tb" x="990" y="458">TIC</text><text class="tb" x="990" y="474">104</text>
+  <text class="tb" x="1082" y="263">TI</text><text class="tb" x="1082" y="275">106</text>
+  <text class="tb" x="1082" y="163">PI</text><text class="tb" x="1082" y="175">107</text>
+  <text class="tb" x="1305" y="459">AT</text><text class="tb" x="1305" y="471">108</text>
+  <text class="tb" x="460" y="657">FV-101</text>
+  <text class="tb" x="990" y="554">TV-104</text>
+  <text class="m" x="860" y="285" style="font-size:9.5px">PSV-105</text>
+  <text class="tu" x="1308" y="234">XV-110</text>
+  <text class="tb" x="1295" y="233.5" style="font-size:8.5px">S</text>
+  <text class="m" x="830" y="321.5" style="font-size:10px">M</text>
+  <!-- off-sheet and utility labels -->
+  <text class="m" x="56" y="649.5" style="font-size:9.5px">FEED</text>
+  <text class="tu" x="20" y="624">FROM STORAGE</text>
+  <text class="m" x="1358" y="423.5" style="font-size:8.5px">PRODUCT</text>
+  <text class="m" x="1358" y="653.5" style="font-size:8.5px">BOTTOMS</text>
+  <text class="tu m" x="930" y="254">TO VENT</text>
+  <text class="tu m" x="600" y="582">LPS</text>
+  <text class="tu m" x="600" y="678">COND</text>
+  <text class="tu" x="956" y="415.5">CWR</text>
+  <text class="tu m" x="1030" y="586">CWS</text>
+  <text class="tu" x="1334" y="73.5">CWR</text>
+  <text class="tu" x="1334" y="153.5">CWS</text>
+  <text class="tu" x="1302" y="569.5">LPS</text>
+  <text class="tu" x="1302" y="597.5">COND</text>
+  <!-- equipment callouts -->
+  <text class="te" x="190" y="700">P-101</text><text class="tn" x="190" y="713">FEED PUMP</text>
+  <text class="te" x="600" y="700">E-101</text><text class="tn" x="600" y="713">PREHEATER</text>
+  <text class="te" x="830" y="700">R-101</text><text class="tn" x="830" y="713">JACKETED REACTOR</text>
+  <text class="te" x="960" y="700">P-102</text><text class="tn" x="960" y="713">TRANSFER PUMP</text>
+  <text class="te" x="1150" y="700">C-101</text><text class="tn" x="1150" y="713">PACKED COLUMN</text>
+  <text class="te" x="1252" y="700">E-103</text><text class="tn" x="1252" y="713">REBOILER</text>
+  <text class="te" x="1270" y="25">E-102</text><text class="tn" x="1270" y="38">CONDENSER</text>
+  <text class="te" x="1300" y="330" style="text-anchor:start">V-102</text><text class="tn" x="1300" y="343" style="text-anchor:start">RECEIVER</text>
+</g>
+<path class="hl" d="M96 646 H190 V630 H700 V300 H800 V364"/>
+</svg>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec services" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <h2 id="services-title">What we do</h2>
+    <p class="intro">Four kinds of work for the companies and agencies that run laboratories and pilot processes.</p>
+    <div class="legend">
+    <div class="legend-head" aria-hidden="true"><span>Symbol</span><span>Service</span><span>What it covers</span></div>
+    <ul class="rows">
+      <li class="row">
+        <svg class="sym dwg" viewBox="0 0 120 100" aria-hidden="true">
+          <path class="t" d="M27 42 V74 A25 13 0 0 0 77 74 V42 M27 42 H32 M72 42 H77"/>
+          <path class="e" d="M32 34 A20 9 0 0 1 72 34 V74 A20 9 0 0 1 32 74 Z"/>
+          <path class="s" d="M32 34 H72 M32 74 H72"/>
+          <path class="e" d="M45 12a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" style="stroke-width:1.5"/>
+          <path class="t" d="M52 19 V67"/>
+          <path class="t" style="fill:var(--ink)" d="M52 66 Q46 61 40 63 Q45 69 52 66 Z M52 66 Q58 71 64 69 Q59 63 52 66 Z"/>
+          <path class="s" d="M82 34 H104 M82 74 H104" style="stroke:var(--ink)"/>
+          <path class="t" d="M98 34 V74"/>
+          <path class="a" d="M95 41 L98 34 L101 41 Z M95 67 L98 74 L101 67 Z"/>
+        </svg>
+        <div>
+          <h3>Engineering and design</h3>
+          <p class="symname">Jacketed vessel, agitated</p>
+        </div>
+        <ul class="scope">
+          <li>Conceptual engineering</li>
+          <li>Process and facilities systems</li>
+          <li>R&amp;D laboratory design, construction and relocation</li>
+        </ul>
+      </li>
+      <li class="row">
+        <svg class="sym dwg" viewBox="0 0 120 100" aria-hidden="true">
+          <path class="e" d="M14 98 A46 16 0 0 1 106 98"/>
+          <path class="p" d="M60 82 V67 M60 60 V50"/>
+          <path class="t" d="M52 67 H68 M52 60 H68"/>
+          <path class="t" d="M54 64.5 A7 4.5 0 0 1 66 64.5"/>
+          <path class="v" d="M52 50 H68 L60 36 Z"/>
+          <path class="v" d="M74 28 V44 L60 36 Z"/>
+          <path class="t" d="M60 36 V28 L55 25 L65 21 L55 17 L65 13 L60 10 V7 M54 7 H66"/>
+          <path class="p" d="M74 36 H104"/>
+          <path class="a" d="M98 32 L106 36 L98 40 Z"/>
+        </svg>
+        <div>
+          <h3>Risk management</h3>
+          <p class="symname">Pressure safety valve over a rupture disc</p>
+        </div>
+        <ul class="scope">
+          <li>Consulting for safety programs and systems, specializing in chemical and process safety</li>
+        </ul>
+      </li>
+      <li class="row">
+        <svg class="sym dwg" viewBox="0 0 120 100" aria-hidden="true">
+          <path class="p" d="M6 84 H112"/>
+          <path class="a" d="M100 80 L108 84 L100 88 Z"/>
+          <path class="t" d="M30 84 V62"/>
+          <path class="i" d="M15 47a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+          <path class="i" d="M73 32 H103 V62 H73 Z"/>
+          <path class="i" d="M73 47a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+          <path class="t" d="M73 47 H103"/>
+          <path class="g" d="M45 47 H73"/>
+          <text class="tb" x="30" y="45">AT</text><text class="tb" x="30" y="57">301</text>
+          <text class="tb" x="88" y="44">AI</text><text class="tb" x="88" y="58">301</text>
+        </svg>
+        <div>
+          <h3>R&amp;D support services</h3>
+          <p class="symname">Analyzer loop, field transmitter to indicator</p>
+        </div>
+        <ul class="scope">
+          <li>Continuous process verification</li>
+          <li>Calibrations and metrology</li>
+        </ul>
+      </li>
+      <li class="row">
+        <svg class="sym dwg" viewBox="0 0 120 100" aria-hidden="true">
+          <path class="p" d="M4 50 H40"/>
+          <path class="a" d="M30 46 L38 50 L30 54 Z"/>
+          <path class="e" d="M40 38 H98 L112 50 L98 62 H40 Z"/>
+          <text class="m" x="73" y="53.5" style="font-size:9px">TO SITE</text>
+        </svg>
+        <div>
+          <h3>Staffing</h3>
+          <p class="symname">Off-sheet connector</p>
+        </div>
+        <ul class="scope">
+          <li>Professionals to support your laboratory R&amp;D and pilot process operations</li>
+        </ul>
+      </li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec approach" id="approach" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div><h2 id="approach-title">Our approach</h2></div>
+    <div>
+      <p class="belief">We believe in a unique and customized experience for every client.</p>
+      <p class="body">Each company is unique. We tailor the work to you: your industry, your culture, your one-of-a-kind challenges.</p>
+      <h3>Our mission</h3>
+      <p class="mission">To transform the way engineering services are delivered, enabling an environmentally and socially responsible, safe, healthy and prosperous working environment that improves the quality of life.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec clients" id="clients" aria-labelledby="clients-title">
+  <div class="wrap">
+    <div><h2 id="clients-title">Clients</h2></div>
+    <div class="client-cols">
+      <div>
+        <h3>Private sector</h3>
+        <ul>
+          <li>The Procter and Gamble Company</li>
+          <li>JohnsonDanforth and Associates</li>
+          <li>Foth Process Solutions</li>
+          <li>Pak/Teem</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Federal government</h3>
+        <ul>
+          <li>General Services Administration</li>
+          <li>National Institute for Occupational Safety and Health</li>
+          <li>Centers for Disease Control and Prevention</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 id="contact-title">Contact</h2>
+    <p class="intro">Call or email to talk through a laboratory project, a pilot process or a safety program.</p>
+    <div class="tblock">
+      <div class="tb-name">
+        <span class="tb-label">Company</span>
+        <p class="tb-word">Steppingstone <span>Engineering, Inc.</span></p>
+        <p class="tb-sub">Professionals supporting laboratory R&amp;D and pilot process operations</p>
+      </div>
+      <div class="tb-phone">
+        <span class="tb-label">Phone</span>
+        <a href="tel:+15132360385">513-236-0385</a>
+        <p class="call-note">Cincinnati, Eastern time</p>
+      </div>
+      <div class="tb-addr">
+        <span class="tb-label">Address</span>
+        <address>642 Delta Ave<br>Cincinnati, Ohio 45226</address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=642+Delta+Ave%2C+Cincinnati%2C+OH+45226">Get directions</a>
+      </div>
+      <div class="tb-email">
+        <span class="tb-label">Email</span>
+        <a href="mailto:contact@steppingstoneengineering.com">contact@steppingstoneengineering.com</a>
+      </div>
+      <div class="tb-foot"><span>&copy; Steppingstone Engineering, Inc.</span><span>Sheet 1 of 1</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+(function () {
+  var svg = document.querySelector('.pid');
+  if (!svg || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  try {
+    svg.querySelectorAll('.draw path').forEach(function (el) {
+      var b = el.getBBox();
+      el.setAttribute('pathLength', '1');
+      el.style.animationDelay = (0.1 + (b.x / 1400) * 1.15).toFixed(2) + 's';
+    });
+    svg.querySelectorAll('.fade > *').forEach(function (el) {
+      var b = el.getBBox();
+      el.style.animationDelay = (0.55 + (b.x / 1400) * 1.15).toFixed(2) + 's';
+    });
+    svg.querySelector('.hl').setAttribute('pathLength', '1');
+    document.documentElement.classList.add('animate');
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
